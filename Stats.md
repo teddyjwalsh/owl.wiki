@@ -30,7 +30,7 @@ Secondary Stats are resultant calculations of primary stats that the game uses t
 - Anxiety Coefficient: Should be 0-1 representation of degradation of ability from anxiety
   - Could be affected by number of enemies, number of teammates, amount of reward?
 - Temperature Coefficient: Should be 0-1. In ideal temperatures for character, should be 1.
-  - 1/((Ideal Temperature) - (Current Temperature) + 1)^2
+  - 1/abs((Ideal Temperature) - (Current Temperature) + 1)
 - Move Speed: should be affected by temperature, and by energy only a little
   - Agility*(Temperature Coefficient)*pow(Energy, 0.2)/(Equipment Size Coefficient)
 - Melee Attack Speed: should be affected by temperature, and by energy only a little
