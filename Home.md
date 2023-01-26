@@ -27,3 +27,6 @@ The player assigns a character to an archery range.
 The character gains aim and dexterity for every unit time spent their
 The character leaves after 2 hours, a number based on their patience stat
 All of these numbers are invisible to the player except upon going into battle and noticing an improvement in hit chance
+
+### Stats
+Characters' abilities in battle and in the town as well are decided by a large number of Stats. These stats have complex interactions to result in concrete numbers such as Move Speed or Learning Coefficient.
