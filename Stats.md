@@ -23,7 +23,7 @@ Current theorized Primary Stats:
 - Observation: should affect character's general effectiveness
 - Energy: current fraction of stamina available
 
-## Secondary Stats
+# Secondary Stats
 
 Secondary Stats are resultant calculations of primary stats that the game uses to decide things for the character
 
