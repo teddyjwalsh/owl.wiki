@@ -1,0 +1,32 @@
+# Introduction
+
+Stats are what differentiate characters. They are hidden numbers representing character/physical traits of the character. Stats should correspond to intuitive, "fundamental" human traits such as Patience or Strength. These should all interact together in different ways to affect the way the character interacts with the world around it. The player should learn about the character through these interactions, not through the numbers.
+
+# Primary Stats
+
+Primary Stats are the building blocks of behavior affecting numbers. For instance, things that are directly evident in the game, such as move speed, should be a result of combining Primary Stats such as Move Speed = Agility*Energy/Size.
+Current theorized Primary Stats:
+
+- Agility: concept is self explanatory, but should affect general speed of doing things
+- Dexterity: should affect fidgety, small, precise things
+- Strength: should affect Character's effectiveness in being forceful
+- Intelligence: should affect character's learning, teaching
+- Patience: should affect character's ability to stick to something, teaching
+- Friendliness: should affect general interactions with others
+- Base Size: should affect character's visibility and movement
+- Stamina: should affect character's ability to do physical things for longer times
+- Age: should scale other stats. possibly make physical stats worse and mental stats better.
+- Temperature Sensibility: should scale other stats based on temperature
+- Magic: should affect character's ability to learn/do magic
+- Pride: should affect learning, interacting with others
+- Anxiety: should affect character's stats in stressful situations
+- Observation: should affect character's general effectiveness
+- Energy: current fraction of stamina available
+
+## Secondary Stats
+
+Secondary Stats are resultant calculations of primary stats that the game uses to decide things for the character
+
+- Temperature Coefficient: Should be 0-1. In ideal temperatures for character, should be 1.
+- Move Speed: should be affected by temperature, and by energy only a little
+  Agility*(Temperature Coefficient)*pow(Energy, 0.2)
