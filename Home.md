@@ -30,3 +30,19 @@ All of these numbers are invisible to the player except upon going into battle a
 
 ### Stats
 Characters' abilities in battle and in the town as well are decided by a large number of Stats. These stats have complex interactions to result in concrete numbers such as Move Speed or Learning Coefficient.
+
+## Vertical Slice Game Loop
+1. Click Start Game
+2. Introduced to 4 team members through a simple bio with some gun/armor info. No numbers.
+3. Click go to first battle
+4. First battle is somewhat predictable, easy
+5. Upon Victory: Awarded Money: GOTO 7
+6. Upon Loss: Go to Start Game Screen
+7. In Town for 60 seconds. Drag teammates to buildings. They stay for a certain amount of time then pop out when done. Can also buy some basic armor/guns
+8. Equip phase: Equip characters with available items (Time limited?)
+9. Second battle more random, harder. Should showcase things trained for somehow?
+10. Awarded Money and one random item.
+11. In Town again for limited time.
+12. Equip phase
+13. Third and final battle. Should be a randomly high stat character serving as a boss.
+14. On win: Congrats
