@@ -48,7 +48,7 @@ Secondary Stats are resultant calculations of primary stats that the game uses t
 - Max Health
   - Strength*Stamina
 - Cooldown after movement:
-  - 1/(Stamina*Dexterity*(Anxiety Coefficient))
+  - 1/(Stamina*Dexterity*(Anxiety Coefficient)*pow(Energy, X))
 
 # Training
 Stats can be increased through usage in battle or by training in town. The rate at which traits are trained is a little different for each skill but most "learning curves" (very literal in this context) are based on a sigmoid function. The idea is that something is slow/hard to learn at first, then as you pass a certain comfort threshold you learn a lot and get better fast. As you approach the skill ceiling you start to learn slower. So generally skills scale with (time increment)*(1 - sigmoid(current_skill_value)). This should be applied for small increments in time.
