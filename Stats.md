@@ -2,6 +2,8 @@
 
 Stats are what differentiate characters. They are hidden numbers representing character/physical traits of the character. Stats should correspond to intuitive, "fundamental" human traits such as Patience or Strength. These should all interact together in different ways to affect the way the character interacts with the world around it. The player should learn about the character through these interactions, not through the numbers.
 
+Stats, in most cases should be 1.0 for average case and deviate from that based on training etc. The idea is that they can be used as generic normalized multipliers.
+
 # Primary Stats
 
 Primary Stats are the building blocks of behavior affecting numbers. For instance, things that are directly evident in the game, such as move speed, should be a result of combining Primary Stats such as Move Speed = Agility*Energy/Size.
