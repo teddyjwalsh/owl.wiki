@@ -30,9 +30,9 @@ Secondary Stats are resultant calculations of primary stats that the game uses t
 - Anxiety Coefficient: Should be 0-1 representation of degradation of ability from anxiety
 - Temperature Coefficient: Should be 0-1. In ideal temperatures for character, should be 1.
 - Move Speed: should be affected by temperature, and by energy only a little
-  - Agility*(Temperature Coefficient)*pow(Energy, 0.2)
+  - Agility*(Temperature Coefficient)*pow(Energy, 0.2)/(Armor Size Coefficient)
 - Melee Attack Speed: should be affected by temperature, and by energy only a little
-  - Agility*Strength*(Temperature Coefficient)*pow(Energy, 0.2)
+  - Agility*Strength*(Temperature Coefficient)*pow(Energy, 0.2)/(Armor Size Coefficient)
 - Ranged Attack Speed: should be affected by temperature, and by energy only a little
   - Agility*Dexterity*(Temperature Coefficient)*pow(Energy, 0.2)*(Anxiety Coefficient)
 - Size
